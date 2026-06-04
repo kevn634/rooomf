@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build:netlify"
+  # Nitro handles the output directory for Netlify automatically (.netlify folder).
+  # We just need to make sure the environment is set correctly.
+
+[build.environment]
+  NITRO_PRESET = "netlify"
